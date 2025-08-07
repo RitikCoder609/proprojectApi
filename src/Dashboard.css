@@ -1,0 +1,62 @@
+/* Dashboard.css */
+
+.dashboard-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px 20px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.dashboard-container h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.dashboard-container p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.dashboard-logout-btn {
+  padding: 12px 20px;
+  background-color: #dc3545;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard-logout-btn:hover {
+  background-color: #00b7ff;
+}
+
+/* 📱 Responsive design for small screens */
+@media (max-width: 600px) {
+  .dashboard-container {
+    margin: 20px 10px;
+    padding: 20px 15px;
+  }
+
+  .dashboard-container h2 {
+    font-size: 20px;
+  }
+
+  .dashboard-container p {
+    font-size: 14px;
+  }
+
+  .dashboard-logout-btn {
+    width: 100%;
+    font-size: 15px;
+    padding: 10px;
+  }
+}

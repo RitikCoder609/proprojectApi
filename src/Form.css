@@ -1,0 +1,107 @@
+/* ✅ Main container to center the form and apply hover effect */
+
+
+
+.form-container {
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 400px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+}
+
+/* 🖱️ Hover effect for the card */
+.form-container:hover {
+  background-color: #3095ee; /* Light blue shade */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+/* ✅ Form styling */
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Form Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+  
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Submit Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0c79ec;
+}
+
+/* Error Messages */
+p {
+  font-size: 14px;
+  color: red;
+  margin: -8px 0 10px 0;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 10px;
+    margin: 20px 10px;
+  }
+
+  form {
+    padding: 16px;
+  }
+
+  input,
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
